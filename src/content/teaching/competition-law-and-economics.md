@@ -1,6 +1,7 @@
 ---
 title: "Competition Law and Economics"
 code: "LL4496V / LL5496V / LLJ5496V"
+sort_key: 3
 materials_path: "CompiLnE"
 description: "Seminar on the economic considerations informing the competition laws of key jurisdictions, covering intellectual movements in antitrust, collusion, market definition, mergers and common ownership, vertical agreements, digital platforms, and predatory pricing."
 ---

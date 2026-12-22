@@ -29,6 +29,7 @@ const teaching = defineCollection({
     materials_repo: z.string().default('kennethkhoocy/teaching-materials'),
     materials_branch: z.string().default('main'),
     materials_path: z.string().optional(),
+    sort_key: z.number().int().optional(),
     description: z.string(),
   }),
 });

@@ -4,7 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionDivider from '../../components/SectionDivider.astro';
 
 const courses = await getCollection('teaching');
-const sorted = courses.sort((a, b) => a.data.title.localeCompare(b.data.title));
+const sorted = courses.sort((a, b) =>
+  (a.data.sort_key ?? Infinity) - (b.data.sort_key ?? Infinity) || a.data.title.localeCompare(b.data.title));
 ---
 
 <BaseLayout title="Teaching">

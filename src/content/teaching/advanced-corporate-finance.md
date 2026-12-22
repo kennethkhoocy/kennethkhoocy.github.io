@@ -1,6 +1,7 @@
 ---
 title: "Advanced Corporate Finance"
 code: "LL4554V"
+sort_key: 4
 materials_path: "CorpFin"
 description: "Course introducing core finance concepts for law students, covering asset pricing, the Efficient Market Hypothesis, the Capital Asset Pricing Model, derivative pricing, capital structures, M&A, corporate governance, and securities regulation."
 ---
